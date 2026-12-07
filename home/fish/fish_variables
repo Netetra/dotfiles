@@ -1,3 +1,4 @@
 # This file contains fish universal variable definitions.
 # VERSION: 3.0
 SETUVAR __fish_webconfig_theme_notification:set\x2dtheme\x2dv1\x2d\x234
+SETUVAR fish_user_paths:/home/netetra/\x2ecargo/bin\x1e/home/netetra/\x2elocal/bin
